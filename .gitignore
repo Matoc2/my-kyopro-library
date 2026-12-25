@@ -1,4 +1,3 @@
-@"
 # PyCharm
 .idea/
 
@@ -13,4 +12,3 @@ venv/
 # Test Files
 input.txt
 output.txt
-"@ | Set-Content -Path .gitignore -Encoding utf8
