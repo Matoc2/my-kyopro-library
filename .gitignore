@@ -1,0 +1,16 @@
+@"
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# Test Files
+input.txt
+output.txt
+"@ | Set-Content -Path .gitignore -Encoding utf8
