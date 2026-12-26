@@ -1,9 +1,8 @@
 from collections import defaultdict
 
-
 # Union-Find（素集合データ構造）
 # Union-Findについての参考URL: https://note.nkmk.me/python-union-find/
-#提出URL:https://atcoder.jp/contests/tessoku-book/submissions/81220436
+#URL:https://github.com/Matoc2/my-kyopro-library/blob/main/Algorithm/Graph/union_find.py
 #\(\alpha(n)\)についてはnが大きくてもめっちゃ小さいぐらいの認識(O(1))。逆アッカーマンなんて知らない
 #0-indexで作成している
 class UnionFind:
