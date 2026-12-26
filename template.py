@@ -3,7 +3,7 @@ from itertools import accumulate,groupby,cycle,repeat,chain,product,combinations
 from bisect import bisect_left, bisect_right
 from collections import defaultdict,Counter,deque #most_commonで最頻値を出せる
 from heapq import heappush,heappop,nlargest
-from math import sqrt,isqrt,factorial,gcd #factrialは階乗,gcdはユークリッド
+from math import sqrt,isqrt,factorial,gcd,lcm #factrialは階乗,gcdはユークリッド
 from sys import setrecursionlimit, stdin; setrecursionlimit(1<<30)
 from functools import cache #メモ化再起
 import sys
