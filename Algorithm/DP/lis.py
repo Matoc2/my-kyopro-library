@@ -2,7 +2,7 @@
 
 # 参考URL：https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_x?utm_source=chatgpt.com
 # 提出URL：https://atcoder.jp/contests/tessoku-book/submissions/81764878
-#　Github URL:
+#　Github URL:https://github.com/Matoc2/my-kyopro-library/blob/main/Algorithm/DP/lis.py
 # LIS (Longest Increasing Subsequence)
 # 最長増加部分列
 #
