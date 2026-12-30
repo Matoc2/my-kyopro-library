@@ -1,6 +1,6 @@
 # Segment Tree（セグメント木）
 # 参考URL：https://atcoder.github.io/ac-library/production/document_ja/segtree.html
-# 提出URL：
+# URL：https://github.com/Matoc2/my-kyopro-library/blob/main/Algorithm/DataStructure/segment_tree.py
 # 0-indexで作成している
 # 半開区間[l, r)なので右端を含まないことに注意
 # 一点更新・区間取得を高速に行うデータ構造
