@@ -1,6 +1,6 @@
 #from bisect import bisect_left, bisect_right
 
-# 参考URL：https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_x?utm_source=chatgpt.com
+# 参考URL：https://atcoder.jp/contests/tessoku-book/tasks/tessoku_book_x?utm
 # 提出URL：https://atcoder.jp/contests/tessoku-book/submissions/81764878
 #　Github URL:https://github.com/Matoc2/my-kyopro-library/blob/main/Algorithm/DP/lis.py
 # LIS (Longest Increasing Subsequence)
